@@ -1,14 +1,16 @@
 ## Source code
 
-Once all changes in `master` pass all tests on travis
+Once all changes in `master` pass all tests on travis and on GPU.
 
 Set the package version at the top of `CMakeLists.txt`
 
-    set(PACKAGE_VERSION 1.01)
+    set(PACKAGE_VERSION 1.02)
 
-## Git
+and commit to master. Wait until travis tests pass and the new docs are deployed. This is signaled by a slack message. Check that the docs show the right version.
 
-Create a tag
+## Github
+
+Create a tag by creating a new release with notes on the web
 
 
 ## Conda 
