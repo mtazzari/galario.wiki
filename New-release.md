@@ -17,11 +17,19 @@ Check that the docs at https://mtazzari.github.io/galario/ look ok.
 
 ## Github
 
-1. Create a tag by creating a new release with notes on the web.
-1. Download the tar ball
+Create a tag by creating a new release with notes on the web.
+
+### Download the tar ball and compute the sha256 hash
+sha256 is the prefered checksum -- you can get it for a file with either of 
+    openssl sha256 <file name>
+    sha256sum <file name>
+
+You may need the openssl package, available on conda-forge
+    conda install openssl -c conda-forge
 
 ## Conda 
 
-Our feedstock is at https://github.com/conda-forge/galario-feedstock
+Our feedstock is at https://github.com/conda-forge/galario-feedstock. Clone it, then edit variables at the top of `galario-feedstock/recipe/meta.yaml`
 
-Clone it, then edit `galario-feedstock/recipe/meta.yaml`
+1. `{% set version = "1.0.2" %}
+1. 
