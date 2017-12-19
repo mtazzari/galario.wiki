@@ -41,3 +41,7 @@ Commit the changes and push to origin. This triggers the build on circleci and t
 https://travis-ci.org/conda-forge/galario-feedstock/builds (check build history if latest job not started or finished yet)
 
 https://circleci.com/gh/conda-forge/galario-feedstock
+
+Once finished, check what versions are available with 
+
+    conda info galario
