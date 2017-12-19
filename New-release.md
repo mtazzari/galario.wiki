@@ -20,11 +20,14 @@ Check that the docs at https://mtazzari.github.io/galario/ look ok.
 Create a tag by creating a new release with notes on the web.
 
 ### Download the tar ball and compute the sha256 hash
+
 sha256 is the prefered checksum -- you can get it for a file with either of 
+
     openssl sha256 <file name>
     sha256sum <file name>
 
 You may need the openssl package, available on conda-forge
+
     conda install openssl -c conda-forge
 
 ## Conda 
