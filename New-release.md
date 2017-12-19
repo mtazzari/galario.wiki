@@ -36,4 +36,7 @@ Our feedstock is at https://github.com/conda-forge/galario-feedstock. Edit onlin
     {% set version = "1.0.2" %}
     {% set sha256 = "<sha256sum>" %} 
 
-Commit the changes and push to origin
+Commit the changes and push to origin. This triggers the build on circleci and travis. Check the progress at
+
+https://travis-ci.org/conda-forge/galario-feedstock (check build history if latest job not finished yet)
+
