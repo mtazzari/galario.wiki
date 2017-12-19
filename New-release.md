@@ -17,9 +17,11 @@ Check that the docs at https://mtazzari.github.io/galario/ look ok.
 
 ## Github
 
-Create a tag by creating a new release with notes on the web
-
+1. Create a tag by creating a new release with notes on the web.
+1. Download the tar ball
 
 ## Conda 
 
-Incomplete list of steps...
+Our feedstock is at https://github.com/conda-forge/galario-feedstock
+
+Clone it, then edit `galario-feedstock/recipe/meta.yaml`
