@@ -13,7 +13,7 @@ and commit to master.
 Wait until travis tests pass and the new docs are deployed.This is signaled by a slack message.,
 Look at test output at https://travis-ci.org/mtazzari/galario/ Are there warnings to take care of?
 
-Check that the docs at https://mtazzari.github.io/galario/ show the right version.
+Check that the docs at https://mtazzari.github.io/galario/ look ok. 
 
 ## Github
 
