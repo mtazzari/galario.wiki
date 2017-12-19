@@ -34,5 +34,7 @@ You may need the openssl package, available on conda-forge
 
 Our feedstock is at https://github.com/conda-forge/galario-feedstock. Clone it, then edit variables at the top of `galario-feedstock/recipe/meta.yaml`
 
-1. `{% set version = "1.0.2" %}
-1. 
+    {% set version = "1.0.2" %}
+    {% set sha256 = "<sha256sum>" %} 
+
+Commit the changes and push to origin
