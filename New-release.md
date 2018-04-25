@@ -1,5 +1,9 @@
 ## Source code
 
+### current year
+
+update year in `README.md` and source file copyright notices
+
 Once all changes in `master` pass all tests on travis and on GPU.
 
 Set the package version at the top of `CMakeLists.txt`
@@ -17,7 +21,6 @@ Check that the docs at https://mtazzari.github.io/galario/ look ok.
 
 ## Github
 
-update year in `README.md`
 
 Create a tag by creating a new release on the `Releases` tab with the exact same version as in cmake. Use `v1.0.2` as tag name (`v1.0.2@Target:master`) and `1.0.2` as the the title.
 ### Download the tar ball and compute the sha256 hash
